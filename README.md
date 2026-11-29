@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0371-sum-of-two-integers](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/0371-sum-of-two-integers) |
+| [0507-perfect-number](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [0633-sum-of-square-numbers](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
