@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1329-sort-the-matrix-diagonally](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/1329-sort-the-matrix-diagonally) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3701-compute-alternating-sum](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3701-compute-alternating-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
 |  |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -333,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3701-compute-alternating-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Rashidseikh/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Radix Sort
 |  |
 | ------- |
